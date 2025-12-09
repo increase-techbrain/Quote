@@ -1,0 +1,67 @@
+{
+  "Success" :[
+    {"id": 1, "text": "Success is not accident.", "author": "Pele" },
+    {"id": 2, "text": "small wins lead to big victories.", "author": "Increase🌹" },
+    {"id": 3, "text": "Success is built daily not instantly.", "author": "Increase🎀" },
+    {"id": 4, "text": "the seceret to success is consistency.", "author": "increaseeeeeeeeeee💕" },
+    {"id": 5, "text": "every accomplishment start with the decision to try.", "author": "pele" },
+    {"id": 6, "text": "Plan, execute, grow.", "author": "james" },
+    {"id": 7, "text": "opportunities come to those Prepared.", "author": "Pele" },
+    {"id": 8, "text": "Success begins with self belief.", "author": "pele" },
+    {"id": 9, "text": "Success is earned not given.", "author": "Increase🎀" },
+    {"id": 10, "text": " Make your Success  silent let result speak.", "author": "increaseeeeeeeeeee💕" }
+  ],
+
+   "Discipline" :[
+    {"id": 1, "text": "Discipline creates freedom.", "author": "Jock Willink" },
+    {"id": 2, "text": "Show up every day.", "author": "Increase🌹" },
+    {"id": 3, "text": "your future depends on discipline.", "author": "Increase🎀" },
+    {"id": 4, "text": " your habits shape your destiny.", "author": "increaseeeeeeeeeee💕" },
+    {"id": 5, "text": "stay consistent, not perfect.", "author": "pele" },
+    {"id": 6, "text": "Discipline beats motivation.", "author": "james" },
+    {"id": 7, "text": "opportunities come to those Prepared.", "author": "Pele" },
+    {"id": 8, "text": "Master yourself first.", "author": "pele" },
+    {"id": 9, "text": "Weak up with Purpose. sleep with satifaction.", "author": "Increase🎀" },
+    {"id": 10, "text": " Repeat the work untill it becomes automatic.", "author": " Willink  Increase" }
+  ],
+
+   "Coding" :[
+    {"id": 1, "text": "Talk is cheap. show me the code.", "author": "Linus Torvalds" },
+    {"id": 2, "text": "First solve the problem. then write the code.", "author": "John Johnson" },
+    {"id": 3, "text": "clean code alway looks like it wass written by someson who cares.", "author": "Robert C. Martin" },
+    {"id": 4, "text": "Code more.... stress less", "author": "increaseeeeeeeeeee💕" },
+    {"id": 5, "text": "code is like humor. when you have to explain it it's bad", "author": "cory House" },
+    {"id": 6, "text": "practice untill debugging feels natural.", "author": "james" },
+    {"id": 7, "text": "Every bugs teaches you something.", "author": "Pele" },
+    {"id": 8, "text": "Prefect code dosen't exist only better structure.", "author": "pele" },
+    {"id": 9, "text": "Write code today your future self will thank you for .", "author": "Increase🎀" },
+    {"id": 10, "text": " programming is thinking, not typing.", "author": "Casey Patton" }
+  ],
+  
+  "Motivation" :  [
+    {"id": 1, "text": "Stay focused.", "author": "Linus Torvalds" },
+    {"id": 2, "text": "Believe in yourself     .", "author": "Anon" },
+    {"id": 3, "text": "Your only limit is you.", "author": "Pele" },
+    {"id": 4, "text": "You are stronger than you think.", "author": "Robert C. Martin" },
+    {"id": 5, "text": "Don't stop unntill you're proud", "author": "increaseeeeeeeeeee💕" },
+    {"id": 6, "text": "Dream big. start small", "author": "cory House" },
+    {"id": 7, "text": "Growth requires discomfort.", "author": "james" },
+    {"id": 8, "text": "Keep Moving forward.", "author": "pele" },
+    {"id": 9, "text": "every day is a  fresh chance  .", "author": "Increase🎀" },
+    {"id": 10, "text": " Strength grows in struggle.", "author": "Casey Patton" }
+  ],
+
+   
+  "Study_Hustle" :  [
+    {"id": 1, "text": "Study smart, not hard.", "author": "Linus Torvalds" },
+    {"id": 2, "text": "your hustle determine your success.   .", "author": "Anon" },
+    {"id": 3, "text": "knowledge build confidence.", "author": "Pele" },
+    {"id": 4, "text": "Stay hungry for improvement .", "author": "Robert C. Martin" },
+    {"id": 5, "text": "Focus on progress, not speed", "author": "increaseeeeeeeeeee💕" },
+    {"id": 6, "text": "put inn the work wen  no one is watching.", "author": "cory House" },
+    {"id": 7, "text": "Read, Learn, Grow.", "author": "james" },
+    {"id": 8, "text": "Hard work beats talent wwhen talent doesn't work.", "author": "pele" },
+    {"id": 9, "text": "your future is built on what you study today.", "author": "Increase🎀" },
+    {"id": 10, "text": " Hustle silently. Let success make noise..", "author": "Casey Patton" }
+  ]
+}
